@@ -8,6 +8,8 @@ Try it in your browser at <https://brijrajpatil.github.io/LearnGuitar/>. It open
 
 Status: milestone 1 of 6 is built and in its week of practice ([milestones](docs/product/product-brief.md#milestones)). The app is now a TypeScript web app you can install, rebuilt from a single-file prototype that's kept in [`prototype/`](prototype/).
 
+Reviewing this as a product manager's work? Start with the [product brief](docs/product/product-brief.md), then the [decision notes](docs/decisions/) and the [design system](docs/design/).
+
 ## Why I'm building it
 
 I'm a self-taught guitarist. YouTube tutorials show the chords and the strum, but you can't play along with them, and for many songs there's no tutorial at all. Ultimate Guitar's play-along mixes several instruments, so I couldn't hear my own part or see where the chords and strums change.
